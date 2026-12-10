@@ -1,0 +1,5 @@
+mode,interval,mean_fps,std_fps,mean_ms,yolo_calls,lost_frames_mean
+yolo_only,1,43.54,0.92,22.98,62,0.0
+hybrid,1,31.94,1.51,31.38,62,0.0
+hybrid,5,122.21,10.21,8.24,13,0.0
+hybrid,10,168.99,32.05,6.17,7,0.0

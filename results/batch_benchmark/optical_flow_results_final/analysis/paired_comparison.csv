@@ -1,0 +1,4 @@
+baseline,candidate,tracks,mean_delta_iou,median_delta_iou,wins,losses,ties,win_rate
+lk,lk_ransac,388,0.00381,-5e-05,179,202,7,0.46134
+lk,farneback,388,-0.08222,-0.02604,107,277,4,0.27577
+lk,farneback_center,388,-0.00841,-0.00265,143,241,4,0.36856

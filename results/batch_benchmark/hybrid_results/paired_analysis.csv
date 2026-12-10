@@ -1,0 +1,6 @@
+comparison,n,mean_delta,ci_low,ci_high,wins,losses,ties
+hybrid_10 - hybrid_5,131,0.007963,-0.003915,0.021649,53,74,4
+hybrid_10 - flow_only,131,0.166751,0.13111,0.202321,110,18,3
+hybrid_5 - flow_only,131,0.158788,0.120987,0.195953,107,22,2
+hybrid_10 - yolo_only,131,0.134754,0.09694,0.172986,101,28,2
+hybrid_5 - yolo_only,131,0.126792,0.090707,0.164377,107,22,2

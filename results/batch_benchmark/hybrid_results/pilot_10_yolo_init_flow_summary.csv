@@ -1,0 +1,11 @@
+sequence,target_id,category,run_id,mode,frames,mean_iou,success_05,center_error_valid_px,lost_frames,yolo_scheduled_calls,yolo_matched_calls
+uav0000086_00000_v,0,pedestrian,1,yolo_init_flow_only,115,0.25947,0.191304,72.3484,0,1,1
+uav0000086_00000_v,28,pedestrian,1,yolo_init_flow_only,464,0.159199,0.038793,9.2781,0,1,1
+uav0000086_00000_v,41,people,1,yolo_init_flow_only,464,0.328717,0.344828,15.9647,0,1,1
+uav0000117_02622_v,22,pedestrian,1,yolo_init_flow_only,348,0.152488,0.140805,63.8885,0,1,1
+uav0000137_00458_v,12,car,1,yolo_init_flow_only,227,0.519434,0.563877,20.6874,0,1,1
+uav0000137_00458_v,65,car,1,yolo_init_flow_only,211,0.7908,0.990521,7.9757,0,1,1
+uav0000137_00458_v,53,people,1,yolo_init_flow_only,71,0.665492,0.802817,8.4176,1,1,1
+uav0000137_00458_v,156,people,1,yolo_init_flow_only,189,0.188048,0.153439,16.2877,0,1,1
+uav0000339_00001_v,5,car,1,yolo_init_flow_only,275,0.75274,1.0,5.2341,0,1,1
+uav0000339_00001_v,34,people,1,yolo_init_flow_only,76,0.142964,0.197368,4.7622,61,1,1

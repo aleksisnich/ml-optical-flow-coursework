@@ -1,0 +1,5 @@
+group,method,tracks,frames,mean_iou,median_iou,weighted_iou,mean_success_05,weighted_success_05,mean_center_error_valid_px,lost_frames
+all,lk,388,76019,0.44513,0.48569,0.43942,0.50795,0.50319,159.825,2807
+all,lk_ransac,388,76019,0.44894,0.49419,0.44038,0.51217,0.50095,131.951,6804
+all,farneback,388,76019,0.3629,0.34676,0.35924,0.39648,0.3879,216.131,406
+all,farneback_center,388,76019,0.43672,0.48664,0.43043,0.49652,0.48723,175.548,524
