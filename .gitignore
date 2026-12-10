@@ -1,0 +1,43 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dataset and models
+data/
+datasets/
+*.pt
+*.onnx
+*.pth
+*.ckpt
+
+# YOLO inference cache
+results/batch_benchmark/yolo_cache/
+
+# Videos: publish separately if needed
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Temporary files
+tracking_code.txt
+hybrid_tracking_code.txt
+tracking_montage.jpg
+zoom_inspect.jpg
+hybrid_montage_review.jpg
+hybrid_4_review_montage.jpg
+
+# Local secrets
+.env
+.env.*
+!.env.example
